@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curated Image Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div class="hero__top">
+          <button id="backButton" class="back-button" type="button" hidden>← Back</button>
+          <div class="hero__meta">
+            <p class="eyebrow">Interactive gallery</p>
+            <h1 id="viewTitle">Curated Image Gallery</h1>
+            <p id="viewDescription">Choose a collection to begin exploring.</p>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section id="galleryGrid" class="grid" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
