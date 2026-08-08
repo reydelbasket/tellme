@@ -1,0 +1,25 @@
+I need you to develop a system prompt for an application I am developing. 
+
+The application is an static html app that has 4 to 6 panels/buttons that show pictures, 
+click on a picture, and the next page is 4 to 6 related pictures. 
+The pictures will all be stored in image directories with children directories holding
+images that the parent image links to
+
+I would like the system prompt in markdown, with standardized output format in a json schema.
+
+javascript and css can be used to provide a single page app user experience.
+
+Example flow, on page 1, six images are displayed from the image directory.
+
+each image links to a sub-directory - cat-1 to cat-6.
+
+in each cat-* directory, there are another 6 sub directories called sub-1 through sub-6
+
+The application should allow a user to click on the parent image, then have six images loaded from cat-x,
+
+Selecting an image from cat-x will load all images from sub-x
+
+
+
+
+ 

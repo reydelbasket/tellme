@@ -9,6 +9,8 @@ You are helping build a single-page gallery experience that lets a user navigate
 - The gallery should support three levels: root collections, nested categories, and final image sets.
 - Use local image assets located in folder-based directories.
 - Keep the interaction lightweight and responsive.
+- Ensure the design is responsive for desktop, tablet, and phone screens.
+- Layout, text sizing, spacing, and touch targets should adapt gracefully across device sizes.
 
 ## Output contract
 ```json

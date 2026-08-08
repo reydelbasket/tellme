@@ -1,30 +1,30 @@
 const galleryData = {
   id: "root",
-  title: "Curated image gallery",
-  description: "Select a collection to begin exploring a nested set of visual stories.",
+  title: "Let me help you.",
+  description: "Touch a picture to tell me your story.",
   items: [
     {
       id: "cat-1",
-      title: "Collection 1",
-      caption: "Six linked scenes",
-      image: "images/cover-1.svg",
+      title: "New Symptoms",
+      caption: "New symptoms can be scary. Let's explore them together.",
+      image: "images/symptom.jpg",
       children: [
         {
           id: "sub-1",
-          title: "Scene 1",
-          caption: "A compact narrative set",
+          title: "Pain",
+          caption: "Where does it hurt?.",
           image: "images/cat-1/sub-1/cover.svg",
           items: [
-            { id: "img-1", title: "Image 01", image: "images/cat-1/sub-1/01.svg" },
-            { id: "img-2", title: "Image 02", image: "images/cat-1/sub-1/02.svg" },
-            { id: "img-3", title: "Image 03", image: "images/cat-1/sub-1/03.svg" },
-            { id: "img-4", title: "Image 04", image: "images/cat-1/sub-1/04.svg" }
+            { id: "img-1", title: "Arms", image: "images/cat-1/sub-1/01.svg" },
+            { id: "img-2", title: "Legs", image: "images/cat-1/sub-1/02.svg" },
+            { id: "img-3", title: "Back", image: "images/cat-1/sub-1/03.svg" },
+            { id: "img-4", title: "Head", image: "images/cat-1/sub-1/04.svg" }
           ]
         },
         {
           id: "sub-2",
-          title: "Scene 2",
-          caption: "A compact narrative set",
+          title: "Nausea",
+          caption: "My tummy is upset.",
           image: "images/cat-1/sub-2/cover.svg",
           items: [
             { id: "img-5", title: "Image 01", image: "images/cat-1/sub-2/01.svg" },
@@ -35,8 +35,8 @@ const galleryData = {
         },
         {
           id: "sub-3",
-          title: "Scene 3",
-          caption: "A compact narrative set",
+          title: "Dizziness",
+          caption: "I feel dizzy.",
           image: "images/cat-1/sub-3/cover.svg",
           items: [
             { id: "img-9", title: "Image 01", image: "images/cat-1/sub-3/01.svg" },
@@ -47,8 +47,8 @@ const galleryData = {
         },
         {
           id: "sub-4",
-          title: "Scene 4",
-          caption: "A compact narrative set",
+          title: "Fatigue",
+          caption: "I feel fatigued.",
           image: "images/cat-1/sub-4/cover.svg",
           items: [
             { id: "img-13", title: "Image 01", image: "images/cat-1/sub-4/01.svg" },
@@ -59,8 +59,8 @@ const galleryData = {
         },
         {
           id: "sub-5",
-          title: "Scene 5",
-          caption: "A compact narrative set",
+          title: "Anxiety",
+          caption: "I feel anxious.",
           image: "images/cat-1/sub-5/cover.svg",
           items: [
             { id: "img-17", title: "Image 01", image: "images/cat-1/sub-5/01.svg" },
@@ -71,8 +71,8 @@ const galleryData = {
         },
         {
           id: "sub-6",
-          title: "Scene 6",
-          caption: "A compact narrative set",
+          title: "Depression",
+          caption: "I feel depressed.",
           image: "images/cat-1/sub-6/cover.svg",
           items: [
             { id: "img-21", title: "Image 01", image: "images/cat-1/sub-6/01.svg" },
@@ -85,13 +85,13 @@ const galleryData = {
     },
     {
       id: "cat-2",
-      title: "Collection 2",
-      caption: "Six linked scenes",
-      image: "images/cover-2.svg",
+      title: "Medicine",
+      caption: "More...",
+      image: "images/medicine.png",
       children: [
         {
           id: "sub-1",
-          title: "Scene 1",
+          title: "Feeling Better",
           caption: "A compact narrative set",
           image: "images/cat-2/sub-1/cover.svg",
           items: [
@@ -103,7 +103,7 @@ const galleryData = {
         },
         {
           id: "sub-2",
-          title: "Scene 2",
+          title: "Feeling Worse",
           caption: "A compact narrative set",
           image: "images/cat-2/sub-2/cover.svg",
           items: [
@@ -115,7 +115,7 @@ const galleryData = {
         },
         {
           id: "sub-3",
-          title: "Scene 3",
+          title: "Feeling the Same",
           caption: "A compact narrative set",
           image: "images/cat-2/sub-3/cover.svg",
           items: [
@@ -165,13 +165,13 @@ const galleryData = {
     },
     {
       id: "cat-3",
-      title: "Collection 3",
-      caption: "Six linked scenes",
-      image: "images/cover-3.svg",
+      title: "My Diet",
+      caption: "Discuss your diet with me.",
+      image: "images/diet.png",
       children: [
         {
           id: "sub-1",
-          title: "Scene 1",
+          title: "What I Like",
           caption: "A compact narrative set",
           image: "images/cat-3/sub-1/cover.svg",
           items: [
@@ -183,7 +183,7 @@ const galleryData = {
         },
         {
           id: "sub-2",
-          title: "Scene 2",
+          title: "What I Don't Like",
           caption: "A compact narrative set",
           image: "images/cat-3/sub-2/cover.svg",
           items: [
@@ -195,7 +195,7 @@ const galleryData = {
         },
         {
           id: "sub-3",
-          title: "Scene 3",
+          title: "What I Eat",
           caption: "A compact narrative set",
           image: "images/cat-3/sub-3/cover.svg",
           items: [
@@ -207,7 +207,7 @@ const galleryData = {
         },
         {
           id: "sub-4",
-          title: "Scene 4",
+          title: "What I Avoid",
           caption: "A compact narrative set",
           image: "images/cat-3/sub-4/cover.svg",
           items: [
@@ -219,7 +219,7 @@ const galleryData = {
         },
         {
           id: "sub-5",
-          title: "Scene 5",
+          title: "Supplements",
           caption: "A compact narrative set",
           image: "images/cat-3/sub-5/cover.svg",
           items: [
@@ -231,7 +231,7 @@ const galleryData = {
         },
         {
           id: "sub-6",
-          title: "Scene 6",
+          title: "Beverages",
           caption: "A compact narrative set",
           image: "images/cat-3/sub-6/cover.svg",
           items: [
@@ -245,9 +245,9 @@ const galleryData = {
     },
     {
       id: "cat-4",
-      title: "Collection 4",
-      caption: "Six linked scenes",
-      image: "images/cover-4.svg",
+      title: "Pain Levels",
+      caption: "More...",
+      image: "images/pain.png",
       children: [
         {
           id: "sub-1",
@@ -325,9 +325,9 @@ const galleryData = {
     },
     {
       id: "cat-5",
-      title: "Collection 5",
-      caption: "Six linked scenes",
-      image: "images/cover-5.svg",
+      title: "Going Home",
+      caption: "When it's time to go home, let's talk about it.",
+      image: "images/going-home.jpeg",
       children: [
         {
           id: "sub-1",
@@ -405,9 +405,9 @@ const galleryData = {
     },
     {
       id: "cat-6",
-      title: "Collection 6",
-      caption: "Six linked scenes",
-      image: "images/cover-6.svg",
+      title: "Is the Doctor coming?",
+      caption: "When the doctor is expected, let's discuss it.",
+      image: "images/doctor.jpg",
       children: [
         {
           id: "sub-1",
